@@ -1,0 +1,499 @@
+/* =====================================
+   ABOUT PAGE
+===================================== */
+
+.about-page {
+  width: 100%;
+  background: #fff8f1;
+  color: #302219;
+  overflow: hidden;
+}
+
+/* =====================================
+   HERO BANNER
+===================================== */
+
+.about-hero {
+  width: 100%;
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  padding: 35px 6%;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(75, 43, 29, 0.82) 0%,
+      rgba(75, 43, 29, 0.55) 38%,
+      rgba(75, 43, 29, 0.05) 100%
+    ),
+    url("https://www.myperfumeshop.co.nz/cdn/shop/files/Generated_with_Kive.ai_-_kive-image_1.png?v=1777795832&width=1600")
+      center 38% / cover no-repeat;
+}
+
+.about-hero-content {
+  color: #fff8ef;
+}
+
+.about-hero-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 5vw, 58px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.about-hero-content p {
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.about-hero-line {
+  display: block;
+  width: 55px;
+  height: 1px;
+  background: #fff3e6;
+  margin-top: 18px;
+}
+
+/* =====================================
+   OUR STORY
+===================================== */
+
+.about-story {
+  width: 100%;
+  max-width: 1150px;
+  min-height: 315px;
+  margin: auto;
+  padding: 20px 35px;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-story-image {
+  width: 100%;
+  height: 270px;
+  overflow: hidden;
+  border-radius: 50% 50% 0 0;
+}
+
+.about-story-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-story-content {
+  padding: 15px 0;
+}
+
+.about-story-content h2,
+.about-promise-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.about-story-content p {
+  color: #493b32;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.about-signature {
+  display: inline-block;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 25px;
+  color: #896348;
+  margin-top: 8px;
+}
+
+/* =====================================
+   OUR VALUES
+===================================== */
+
+.about-values {
+  width: 100%;
+  background: #f2e2d3;
+  padding: 15px 30px 20px;
+  text-align: center;
+}
+
+.about-values > h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.about-values-grid {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.about-value {
+  min-height: 85px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: #493426;
+  border-right: 1px solid #c6ad99;
+}
+
+.about-value:last-child {
+  border-right: none;
+}
+
+.about-value svg {
+  margin-bottom: 7px;
+}
+
+.about-value p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* =====================================
+   OUR PROMISE
+===================================== */
+
+.about-promise {
+  width: 100%;
+  min-height: 175px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  background: #fff0e4;
+  overflow: hidden;
+}
+
+.about-promise-content {
+  align-self: center;
+  padding: 22px 7%;
+}
+
+.about-promise-content h2 {
+  font-size: 27px;
+  margin-bottom: 6px;
+}
+
+.about-promise-content p {
+  color: #655043;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-bottom: 5px;
+}
+
+.about-promise-content strong {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.about-discover-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 15px;
+  background: #865b3d;
+  color: #fff8f0;
+
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 11px;
+
+  transition: 0.3s ease;
+}
+
+.about-discover-button:hover {
+  background: #593b29;
+  transform: translateY(-2px);
+}
+
+.about-promise-image {
+  width: 100%;
+  min-height: 175px;
+  overflow: hidden;
+  border-radius: 120px 0 0 0;
+}
+
+.about-promise-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 175px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 850px) {
+  .about-story {
+    gap: 35px;
+    padding: 25px;
+  }
+
+  .about-story-image {
+    height: 245px;
+  }
+
+  .about-story-content h2 {
+    font-size: 30px;
+  }
+
+  .about-signature {
+    font-size: 22px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .about-hero {
+    min-height: 220px;
+    padding: 30px 7%;
+  }
+
+  .about-hero-content h1 {
+    font-size: 43px;
+  }
+
+  .about-hero-content p {
+    font-size: 18px;
+  }
+
+  .about-story {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 25px 22px 30px;
+  }
+
+  .about-story-image {
+    width: 100%;
+    max-width: 340px;
+    height: 280px;
+    margin: auto;
+  }
+
+  .about-story-content {
+    text-align: center;
+  }
+
+  .about-story-content h2 {
+    font-size: 30px;
+  }
+
+  .about-signature {
+    font-size: 23px;
+  }
+
+  .about-values {
+    padding: 20px 12px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 12px;
+  }
+
+  .about-value {
+    min-height: 90px;
+  }
+
+  .about-value:nth-child(2) {
+    border-right: none;
+  }
+
+  .about-value:nth-child(3),
+  .about-value:nth-child(4) {
+    border-top: 1px solid #c6ad99;
+    padding-top: 12px;
+  }
+
+  .about-promise {
+    grid-template-columns: 1fr;
+  }
+
+  .about-promise-content {
+    padding: 28px 24px;
+  }
+
+  .about-promise-image {
+    min-height: 220px;
+    border-radius: 90px 0 0 0;
+  }
+
+  .about-promise-image img {
+    min-height: 220px;
+  }
+}
+
+/* OUR PROMISE - PREMIUM BRAND SECTION */
+
+.about-promise {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  background: #f7eee5;
+  align-items: stretch;
+  min-height: 440px;
+}
+
+.about-promise-content {
+  padding: 55px 9%;
+  align-self: center;
+}
+
+.about-promise-label {
+  color: #987254;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  margin-bottom: 15px;
+}
+
+.about-promise-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 3.5vw, 42px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.about-promise-intro {
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #77563f;
+  margin-bottom: 15px;
+}
+
+.about-promise-description {
+  color: #6f6258;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+.about-promise-points {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  margin-bottom: 23px;
+}
+
+.promise-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.promise-point > span {
+  font-family: "Playfair Display", serif;
+  color: #a27b5d;
+  font-size: 19px;
+}
+
+.promise-point h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 4px;
+}
+
+.promise-point p {
+  color: #75665a;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.about-promise-always {
+  display: block;
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 400;
+  color: #77563f;
+  margin-bottom: 17px;
+}
+
+.about-discover-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 19px;
+  background: #865b3d;
+  color: #fff8f0;
+  text-decoration: none;
+  font-size: 11px;
+  transition: 0.3s ease;
+}
+
+.about-discover-button:hover {
+  background: #593b29;
+}
+
+.about-promise-image {
+  position: relative;
+  min-height: 440px;
+  overflow: hidden;
+  border-radius: 150px 0 0 0;
+}
+
+.about-promise-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 440px;
+  object-fit: cover;
+}
+
+.promise-image-caption {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-shadow: 0 1px 5px #000;
+}
+
+@media (max-width: 768px) {
+  .about-promise {
+    grid-template-columns: 1fr;
+  }
+
+  .about-promise-content {
+    padding: 40px 25px;
+  }
+
+  .about-promise-image {
+    min-height: 300px;
+    border-radius: 100px 0 0 0;
+  }
+
+  .about-promise-image img {
+    min-height: 300px;
+  }
+}

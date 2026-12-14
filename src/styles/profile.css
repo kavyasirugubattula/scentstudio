@@ -1,0 +1,476 @@
+.customer-profile {
+  background: #faf8f5;
+  min-height: 100vh;
+  padding: 45px 7%;
+  color: #302720;
+}
+
+/* PAGE HEADER */
+
+.account-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 38px;
+}
+
+.account-breadcrumb {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #9b8877;
+  margin-bottom: 12px;
+}
+
+.account-breadcrumb span {
+  margin: 0 8px;
+  color: #b99b80;
+}
+
+.account-page-header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  font-weight: 400;
+  margin-bottom: 9px;
+}
+
+.account-header-description {
+  color: #83766b;
+  font-size: 13px;
+}
+
+.account-continue-shopping {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 19px;
+  background: #79563d;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.account-continue-shopping:hover {
+  background: #4e3627;
+}
+
+/* ACCOUNT LAYOUT */
+
+.account-layout {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+/* SIDEBAR */
+
+.account-sidebar {
+  background: #fff;
+  border: 1px solid #eee6dd;
+  padding: 27px 21px;
+}
+
+.account-user-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.account-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #e9d9c9;
+  color: #79563d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.account-user-details h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  font-weight: 400;
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}
+
+.account-user-details p {
+  font-size: 11px;
+  color: #918276;
+  overflow-wrap: anywhere;
+}
+
+.account-member-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 15px;
+  padding: 7px 11px;
+  background: #f5eee7;
+  color: #805d43;
+  font-size: 10px;
+}
+
+.account-sidebar-divider {
+  height: 1px;
+  background: #eee7df;
+  margin: 25px 0;
+}
+
+.account-menu-label {
+  color: #a18d7d;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  margin-bottom: 13px;
+}
+
+.account-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.account-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 11px;
+  text-decoration: none;
+  color: #78695e;
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.account-nav-item span {
+  flex: 1;
+}
+
+.account-nav-item:hover,
+.account-nav-item.active {
+  background: #f5eee7;
+  color: #79563d;
+}
+
+.account-nav-item.active {
+  border-left: 3px solid #9b7657;
+}
+
+.account-signout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 11px;
+  background: transparent;
+  border: none;
+  color: #986b5a;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.account-signout:hover {
+  background: #f8efeb;
+  color: #754534;
+}
+
+/* MAIN CONTENT */
+
+.account-main {
+  min-width: 0;
+}
+
+/* WELCOME */
+
+.account-welcome {
+  background: #f2e9df;
+  padding: 30px 33px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.account-section-kicker {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #9a785d;
+  margin-bottom: 11px;
+}
+
+.account-welcome h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.account-welcome p:not(.account-section-kicker) {
+  font-size: 12px;
+  color: #796c61;
+  line-height: 1.8;
+  max-width: 490px;
+}
+
+.account-welcome-icon {
+  width: 65px;
+  height: 65px;
+  min-width: 65px;
+  border: 1px solid #d9c6b3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8a6548;
+}
+
+/* SHOPPING ACTIVITY */
+
+.account-shopping-activity {
+  background: #f5eee6;
+  padding: 30px 32px;
+  margin-bottom: 32px;
+  border: 1px solid #e9ded2;
+}
+
+.account-shopping-activity h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 400;
+  color: #382b23;
+  margin: 10px 0;
+}
+
+.account-shopping-activity > p:not(.account-section-kicker) {
+  color: #796b60;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 500px;
+  margin-bottom: 18px;
+}
+
+.account-activity-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #805a3e;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.account-activity-link:hover {
+  color: #4d3425;
+}
+
+/* PERSONAL INFORMATION */
+
+.account-information-section {
+  background: #fff;
+  border: 1px solid #eee6dd;
+  padding: 27px 30px;
+  margin-bottom: 25px;
+}
+
+.account-content-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.account-content-heading h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.account-information-icon {
+  width: 40px;
+  height: 40px;
+  background: #f5eee7;
+  color: #89674d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.account-information-card {
+  border-top: 1px solid #eee7df;
+}
+
+.account-information-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 3px;
+  border-bottom: 1px solid #eee7df;
+}
+
+.account-information-label {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #88796d;
+  font-size: 12px;
+}
+
+.account-information-label svg {
+  color: #a18064;
+}
+
+.account-information-row strong {
+  color: #42352c;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.account-information-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #968779;
+  font-size: 11px;
+  margin-top: 17px;
+}
+
+/* DISCOVER BANNER */
+
+.account-shopping-banner {
+  background: #79563d;
+  color: #fff8f1;
+  padding: 28px 31px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.account-shopping-banner p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #e2cbb6;
+  margin-bottom: 10px;
+}
+
+.account-shopping-banner h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 16px;
+}
+
+.account-shopping-banner a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #fff8f1;
+  text-decoration: none;
+  font-size: 12px;
+  border-bottom: 1px solid #d6bda7;
+  padding-bottom: 5px;
+}
+
+.account-shopping-banner > svg {
+  color: #e4cbb5;
+  flex-shrink: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .customer-profile {
+    padding: 35px 4%;
+  }
+
+  .account-layout {
+    grid-template-columns: 230px 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .customer-profile {
+    padding: 28px 18px;
+  }
+
+  .account-page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .account-page-header h1 {
+    font-size: 32px;
+  }
+
+  .account-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .account-sidebar {
+    padding: 22px 18px;
+  }
+
+  .account-welcome {
+    padding: 25px 21px;
+  }
+
+  .account-welcome h2 {
+    font-size: 25px;
+  }
+
+  .account-welcome-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+  }
+
+  .account-information-section {
+    padding: 23px 18px;
+  }
+
+  .account-information-row {
+    align-items: flex-start;
+  }
+
+  .account-shopping-activity {
+    padding: 25px 21px;
+  }
+
+  .account-shopping-activity h3 {
+    font-size: 22px;
+  }
+
+  .account-shopping-banner {
+    padding: 25px 21px;
+  }
+
+  .account-shopping-banner h3 {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 400px) {
+  .account-information-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .account-information-row strong {
+    text-align: left;
+    padding-left: 28px;
+  }
+}

@@ -1,0 +1,238 @@
+.mood-page {
+  background: var(--background);
+  color: var(--text);
+}
+
+/* HERO SECTION */
+
+.mood-hero {
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  padding: 60px 7%;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(42, 27, 20, 0.88),
+      rgba(42, 27, 20, 0.48),
+      rgba(42, 27, 20, 0.12)
+    ),
+    url("https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=2400&q=95");
+
+  background-size: cover;
+  background-position: center 50%;
+  background-repeat: no-repeat;
+}
+
+.mood-hero-content {
+  color: #fffaf4;
+  max-width: 550px;
+}
+
+/* MOOD CARDS */
+
+.mood-section {
+  max-width: 1250px;
+  margin: auto;
+  padding: 65px 30px 70px;
+}
+
+.mood-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.mood-heading > p {
+  color: var(--primary);
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.mood-heading h2,
+.mood-quiz h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.mood-heading span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.mood-card {
+  min-height: 220px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 22px;
+  overflow: hidden;
+  border-radius: 9px;
+  text-decoration: none;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  isolation: isolate;
+  transition: transform 0.3s ease;
+}
+
+.mood-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    0deg,
+    rgba(25, 17, 12, 0.78),
+    rgba(25, 17, 12, 0.04)
+  );
+  transition: background 0.3s ease;
+}
+
+.mood-card:hover {
+  transform: translateY(-5px);
+}
+
+.mood-card:hover::before {
+  background: linear-gradient(
+    0deg,
+    rgba(25, 17, 12, 0.88),
+    rgba(25, 17, 12, 0.18)
+  );
+}
+
+.mood-card-content h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.mood-card-content p {
+  font-size: 13px;
+}
+
+.mood-arrow {
+  position: absolute;
+  right: 18px;
+  bottom: 20px;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  font-size: 19px;
+}
+
+/* QUIZ / COLLECTION BANNER */
+
+.mood-quiz {
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  padding: 45px 8%;
+  background:
+    linear-gradient(90deg, rgba(54, 37, 28, 0.92), rgba(54, 37, 28, 0.65)),
+    url("https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1800&q=90")
+      center 55% / cover no-repeat;
+}
+
+.mood-quiz > div {
+  max-width: 520px;
+}
+
+.mood-quiz .mood-eyebrow {
+  color: #e1c4a6;
+}
+
+.mood-quiz h2 {
+  font-size: 30px;
+  color: #fff8ef;
+}
+
+.mood-quiz > div > p:not(.mood-eyebrow) {
+  color: #eadbce;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.mood-quiz-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 22px;
+  background: #a47a59;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  border-radius: 3px;
+  transition: background 0.3s ease;
+}
+
+.mood-quiz-button:hover {
+  background: #795438;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .mood-hero {
+    min-height: 300px;
+    padding: 45px 7%;
+    background-position: 58% center;
+  }
+
+  .mood-section {
+    padding: 45px 20px;
+  }
+
+  .mood-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .mood-card {
+    min-height: 190px;
+    padding: 15px;
+  }
+
+  .mood-card-content h3 {
+    font-size: 19px;
+  }
+
+  .mood-arrow {
+    right: 12px;
+    bottom: 13px;
+    width: 27px;
+    height: 27px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mood-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mood-card {
+    min-height: 210px;
+  }
+
+  .mood-heading h2 {
+    font-size: 27px;
+  }
+
+  .mood-quiz {
+    padding: 40px 7%;
+  }
+}
