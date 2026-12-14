@@ -1,16 +1,136 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# SCENTSTUDIO – Luxury Perfume E-Commerce Website
 
-Currently, two official plugins are available:
+A modern and elegant perfume e-commerce website built using React.js and Vite. ScentStudio provides customers with a seamless shopping experience to explore fragrances, discover perfumes by mood, manage wishlists, and place orders.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Overview
 
-## React Compiler
+ScentStudio is a frontend-based e-commerce application designed for a luxury perfume store. It includes separate customer and administrator modules to manage shopping activities and store operations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+### Customer Module
+- Customer Registration and Login
+- Home Page with Featured Perfumes
+- Browse Perfume Collections
+- Shop by Mood
+- Product Details
+- Search and Filter Products
+- Shopping Cart
+- Wishlist Management
+- Checkout
+- My Orders
+- Customer Profile
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Admin Module
+- Admin Login
+- Admin Dashboard
+- Manage Products (Add, Edit, Delete)
+- Manage Orders
+- Update Order Status
+- Manage Stock and Inventory
+- Manage Registered Customers
+- Manage Customer Reviews
+- Low Stock and Out-of-Stock Alerts
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website Structure |
+| CSS3 | Styling and Layout |
+| JavaScript | Application Logic |
+| React.js | Frontend Development |
+| React Router DOM | Navigation |
+| LocalStorage | Browser Data Storage |
+| Lucide React | Icons |
+| Vite | Development and Build Tool |
+
+## Project Structure
+
+```text
+scentstudio/
+├── public/
+├── src/
+│   ├── admin/
+│   ├── components/
+│   ├── context/
+│   ├── data/
+│   ├── pages/
+│   ├── styles/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/kavyasirugubattula/scentstudio.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd scentstudio
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+### 5. Open in Browser
+
+```text
+http://localhost:5173/
+```
+
+## Application Storage
+
+This project uses browser LocalStorage to maintain:
+- Customer information
+- Product information
+- Shopping cart
+- Wishlist
+- Orders
+- Stock details
+- Customer reviews
+
+## Limitations
+
+- This is a frontend-only project.
+- Data is stored in browser LocalStorage.
+- Backend database integration is not implemented.
+- Real online payment gateway integration is not implemented.
+- Authentication is a frontend demonstration and is not suitable for production use.
+
+## Future Enhancements
+
+- Backend integration using Spring Boot or Node.js.
+- Database integration using MySQL.
+- Secure authentication and authorization.
+- Online payment gateway integration.
+- Real-time order tracking.
+- Email notifications.
+
+## Developed By
+
+**Kavya Sirugubattula**
+
+B.Tech – Computer Science and Engineering (AI & ML)
+
+## License
+
+This project is developed for academic and educational purposes.
